@@ -1,0 +1,78 @@
+@import url(https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap);
+body {
+  margin: 0;
+  background-color: #ddd;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans',
+    'Droid Sans', 'Helvetica Neue', sans-serif;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+.ant-statistic-content{
+  font-size: 14px !important;
+}
+.overflow-hidden{
+  overflow: hidden;
+}
+.ant-select-dropdown-menu-item {
+  line-height: 20px;
+  padding: 5px 18px;
+  white-space:normal !important;
+}
+
+body{
+  font-family: 'Montserrat', sans-serif;
+}
+.ant-menu-submenu-title:hover a,
+.ant-menu-submenu-popup,
+.ant-menu-submenu-popup ul li a {
+  color: #fff !important;
+}
+.ant-menu-submenu-popup ul li i::before,
+.ant-menu-submenu-popup ul li i::after {
+  background: #fff !important;
+}
+.ant-menu-submenu-popup .ant-menu-item-group-title {
+  display: none;
+}
+.ant-menu-submenu-popup,
+.ant-menu-submenu-popup ul {
+  background-color: #f68d1f !important;
+  border-radius: 0px;
+  margin-top: -5px;
+}
+.ant-menu-item-group-list .ant-menu-item {
+  /* margin-top: -7px; */
+  border-bottom: 1px solid white;
+  margin: -7px 0 0 0;
+}
+.ant-menu-submenu-vertical > .ant-menu-submenu-title .ant-menu-submenu-arrow {
+  position: absolute;
+  top: 50%;
+  right: 26px;
+}
+.ant-form-vertical .ant-form-item-label {
+  padding-bottom: 0px;
+}
+.ant-form-vertical .ant-form-item {
+  padding-bottom: 0px;
+}
+
+@media (max-width: 991px){
+  .ant-menu .ant-menu-submenu-title{
+    padding: 0 15px !important;
+  }
+  .ant-menu .ant-menu-item{
+    padding: 5px 30px !important;
+    height: auto !important;
+  }
+  .ant-menu .ant-menu-item.support-link{
+    padding: 0 15px !important;
+  }
+}
+
